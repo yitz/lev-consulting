@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lev Consulting | The Heart of Your Finances — Outsourced CFO for Nursing Homes</title>
+    <meta name="description" content="Lev Consulting delivers outsourced CFO services exclusively for nursing homes and healthcare facilities. Financial audits, investor reporting, cost optimization, and bank compliance.">
+    <meta property="og:title" content="Lev Consulting — The Heart of Your Finances">
+    <meta property="og:description" content="Outsourced CFO services built exclusively for nursing homes. Drive profitability, ensure compliance, and impress investors.">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian:  { DEFAULT: '#0D1117', light: '#161B22' },
+                        charcoal:  '#161B22',
+                        emerald:   { DEFAULT: '#2FBF71', light: '#34D67E', dark: '#1F7A54' },
+                        gold:      '#E8B931',
+                        heart:     '#E04040',
+                        bone:      '#F0EDE8',
+                        ash:       '#8B949E',
+                        border:    '#30363D',
+                    },
+                    fontFamily: {
+                        serif:  ['Playfair Display', 'Georgia', 'serif'],
+                        sans:   ['Inter', 'system-ui', 'sans-serif'],
+                        mono:   ['JetBrains Mono', 'monospace'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Lev Consulting",
+        "description": "Outsourced CFO services for nursing homes and healthcare facilities",
+        "telephone": "+1-516-551-3191",
+        "email": "levconsultingllc@gmail.com",
+        "areaServed": "US",
+        "serviceType": ["CFO Services", "Financial Audit", "Healthcare Finance", "Bank Compliance"]
+    }
+    </script>
+</head>
+<body class="bg-obsidian text-bone font-sans antialiased">
+
+    <!-- ======================== HEADER ======================== -->
+    <header id="main-header" class="fixed top-0 left-0 right-0 z-50 bg-obsidian/80 backdrop-blur-sm">
+        <nav class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-lg bg-emerald/10 border border-emerald/20 flex items-center justify-center group-hover:bg-emerald/20 transition-colors">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2FBF71" stroke-width="2" stroke-linecap="round">
+                            <path d="M3 12h4l3-9 4 18 3-9h4"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="text-lg font-serif font-bold text-bone tracking-wide">Lev</span>
+                        <span class="text-lg font-serif font-light text-ash ml-1">Consulting</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="services.html" class="text-sm text-ash hover:text-bone transition-colors">Services</a>
+                    <a href="benefits.html" class="text-sm text-ash hover:text-bone transition-colors">Benefits</a>
+                    <a href="about.html" class="text-sm text-ash hover:text-bone transition-colors">About</a>
+                    <a href="blog.html" class="text-sm text-ash hover:text-bone transition-colors">Insights</a>
+                    <a href="contact.html" class="text-sm text-ash hover:text-bone transition-colors">Contact</a>
+                    <a href="contact.html" class="ml-2 px-5 py-2.5 bg-emerald text-obsidian text-sm font-semibold rounded-lg hover:bg-emerald-light transition-colors">
+                        Get Started
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden text-bone p-2" aria-expanded="false" aria-label="Toggle menu">
+                    <svg class="menu-open w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                    <svg class="menu-close w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden lg:hidden pb-6 border-t border-border mt-2 pt-4">
+                <div class="flex flex-col gap-4">
+                    <a href="services.html" class="text-ash hover:text-bone transition-colors">Services</a>
+                    <a href="benefits.html" class="text-ash hover:text-bone transition-colors">Benefits</a>
+                    <a href="about.html" class="text-ash hover:text-bone transition-colors">About</a>
+                    <a href="blog.html" class="text-ash hover:text-bone transition-colors">Insights</a>
+                    <a href="contact.html" class="text-ash hover:text-bone transition-colors">Contact</a>
+                    <a href="contact.html" class="mt-2 px-5 py-2.5 bg-emerald text-obsidian text-sm font-semibold rounded-lg text-center hover:bg-emerald-light transition-colors">
+                        Get Started
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ======================== HERO ======================== -->
+    <section class="cursor-glow relative min-h-screen flex items-center pt-20 overflow-hidden">
+        <!-- Background glow -->
+        <div class="absolute inset-0 pointer-events-none">
+            <div class="absolute top-1/2 right-1/4 w-[600px] h-[600px] bg-emerald/5 rounded-full blur-[120px] -translate-y-1/2"></div>
+            <div class="absolute bottom-0 left-1/4 w-[400px] h-[400px] bg-heart/[0.03] rounded-full blur-[100px]"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10 w-full">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <!-- Left — Copy -->
+                <div class="fade-in-up">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-charcoal border border-border text-xs font-mono text-ash mb-8">
+                        <span class="w-2 h-2 rounded-full bg-emerald animate-pulse"></span>
+                        Outsourced CFO for Healthcare
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-serif font-bold leading-[1.1] mb-6">
+                        The <span class="text-emerald">Heart</span> of<br>
+                        Your Finances
+                    </h1>
+
+                    <p class="text-lg lg:text-xl text-ash leading-relaxed max-w-lg mb-10">
+                        Expert CFO services built exclusively for nursing homes.
+                        We drive profitability, ensure compliance, and give investors
+                        the confidence they need.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="contact.html" class="px-8 py-4 bg-emerald text-obsidian font-semibold rounded-lg hover:bg-emerald-light transition-all hover:shadow-[0_0_24px_rgba(47,191,113,0.3)] text-center">
+                            Schedule a Consultation
+                        </a>
+                        <a href="services.html" class="px-8 py-4 border border-border text-bone font-medium rounded-lg hover:border-emerald/40 hover:bg-emerald/5 transition-all text-center">
+                            See Our Services
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right — Heartbeat SVG Animation -->
+                <div class="fade-in-up fade-delay-2 relative flex items-center justify-center">
+                    <svg viewBox="0 0 500 300" class="w-full max-w-lg" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Grid lines (subtle) -->
+                        <line x1="0" y1="75" x2="500" y2="75" stroke="#30363D" stroke-width="0.5" opacity="0.3"/>
+                        <line x1="0" y1="150" x2="500" y2="150" stroke="#30363D" stroke-width="0.5" opacity="0.3"/>
+                        <line x1="0" y1="225" x2="500" y2="225" stroke="#30363D" stroke-width="0.5" opacity="0.3"/>
+                        <line x1="125" y1="0" x2="125" y2="300" stroke="#30363D" stroke-width="0.5" opacity="0.3"/>
+                        <line x1="250" y1="0" x2="250" y2="300" stroke="#30363D" stroke-width="0.5" opacity="0.3"/>
+                        <line x1="375" y1="0" x2="375" y2="300" stroke="#30363D" stroke-width="0.5" opacity="0.3"/>
+
+                        <!-- Heartbeat line that morphs into upward chart -->
+                        <path class="hero-heartbeat"
+                              d="M 0,180 L 40,180 L 55,180 L 65,120 L 75,210 L 85,60 L 95,200 L 105,150 L 120,180 L 160,180 L 175,180 L 185,130 L 195,200 L 205,70 L 215,190 L 225,160 L 240,175
+                                 L 280,170 L 310,160 L 340,145 L 370,120 L 400,90 L 430,65 L 460,45 L 500,20"
+                              fill="none" stroke="#2FBF71" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+                        <!-- Glow version of the line -->
+                        <path class="hero-heartbeat"
+                              d="M 0,180 L 40,180 L 55,180 L 65,120 L 75,210 L 85,60 L 95,200 L 105,150 L 120,180 L 160,180 L 175,180 L 185,130 L 195,200 L 205,70 L 215,190 L 225,160 L 240,175
+                                 L 280,170 L 310,160 L 340,145 L 370,120 L 400,90 L 430,65 L 460,45 L 500,20"
+                              fill="none" stroke="#2FBF71" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.15" filter="blur(4px)"/>
+
+                        <!-- Pulse dot at the end -->
+                        <circle cx="500" cy="20" r="4" fill="#2FBF71" opacity="0">
+                            <animate attributeName="opacity" values="0;1;0.6" dur="2.5s" begin="0.5s" fill="freeze"/>
+                            <animate attributeName="r" values="4;6;4" dur="2s" begin="3s" repeatCount="indefinite"/>
+                        </circle>
+
+                        <!-- Data labels -->
+                        <text x="460" y="15" fill="#2FBF71" font-family="JetBrains Mono" font-size="10" opacity="0">
+                            +47%
+                            <animate attributeName="opacity" values="0;1" dur="0.5s" begin="2.5s" fill="freeze"/>
+                        </text>
+                    </svg>
+
+                    <!-- Floating stat badges -->
+                    <div class="absolute top-4 right-4 bg-charcoal/90 backdrop-blur border border-border rounded-lg px-4 py-3 fade-in-up fade-delay-3">
+                        <p class="text-xs text-ash font-mono uppercase tracking-wider">Avg. Savings</p>
+                        <p class="text-xl font-mono font-bold text-emerald">$200K+</p>
+                    </div>
+                    <div class="absolute bottom-8 left-0 bg-charcoal/90 backdrop-blur border border-border rounded-lg px-4 py-3 fade-in-up fade-delay-4">
+                        <p class="text-xs text-ash font-mono uppercase tracking-wider">Client Retention</p>
+                        <p class="text-xl font-mono font-bold text-gold">98%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== TRUST BAR ======================== -->
+    <section class="bg-charcoal border-y border-border py-8">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-0">
+                <div class="lg:border-r lg:border-border text-center lg:pr-8">
+                    <p class="text-3xl lg:text-4xl font-mono font-bold text-bone">
+                        <span data-count="50" data-prefix="$" data-suffix="M+">$0</span>
+                    </p>
+                    <p class="text-sm text-ash mt-1">Managed Annually</p>
+                </div>
+                <div class="lg:border-r lg:border-border text-center lg:px-8">
+                    <p class="text-3xl lg:text-4xl font-mono font-bold text-bone">
+                        <span data-count="150" data-suffix="+">0</span>
+                    </p>
+                    <p class="text-sm text-ash mt-1">Facilities Served</p>
+                </div>
+                <div class="lg:border-r lg:border-border text-center lg:px-8">
+                    <p class="text-3xl lg:text-4xl font-mono font-bold text-bone">
+                        <span data-count="98" data-suffix="%">0</span>
+                    </p>
+                    <p class="text-sm text-ash mt-1">Client Retention</p>
+                </div>
+                <div class="text-center lg:pl-8">
+                    <p class="text-3xl lg:text-4xl font-mono font-bold text-bone">
+                        <span data-count="20" data-suffix="+">0</span>
+                    </p>
+                    <p class="text-sm text-ash mt-1">Years Experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== PROBLEM / SOLUTION ======================== -->
+    <section class="py-24 lg:py-32">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in-up">
+                <p class="text-sm font-mono text-emerald uppercase tracking-widest mb-4">The Challenge</p>
+                <h2 class="text-3xl lg:text-5xl font-serif font-bold">The Nursing Home CFO Gap</h2>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8 lg:gap-16">
+                <!-- Problem -->
+                <div class="bg-charcoal rounded-2xl p-8 lg:p-10 border border-border fade-in-up">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-lg bg-heart/10 flex items-center justify-center">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E04040" stroke-width="2">
+                                <path d="M3 12h18"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-serif font-semibold text-heart">Without a Dedicated CFO</h3>
+                    </div>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 mt-0.5 flex-shrink-0 text-heart/60" fill="currentColor" viewBox="0 0 20 20"><path d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.28 7.22a.75.75 0 00-1.06 1.06L8.94 10l-1.72 1.72a.75.75 0 101.06 1.06L10 11.06l1.72 1.72a.75.75 0 101.06-1.06L11.06 10l1.72-1.72a.75.75 0 00-1.06-1.06L10 8.94 8.28 7.22z"/></svg>
+                            <span class="text-ash">Financial reports arrive weeks late with errors and inconsistencies</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 mt-0.5 flex-shrink-0 text-heart/60" fill="currentColor" viewBox="0 0 20 20"><path d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.28 7.22a.75.75 0 00-1.06 1.06L8.94 10l-1.72 1.72a.75.75 0 101.06 1.06L10 11.06l1.72 1.72a.75.75 0 101.06-1.06L11.06 10l1.72-1.72a.75.75 0 00-1.06-1.06L10 8.94 8.28 7.22z"/></svg>
+                            <span class="text-ash">Investors lose confidence due to lack of financial transparency</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 mt-0.5 flex-shrink-0 text-heart/60" fill="currentColor" viewBox="0 0 20 20"><path d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.28 7.22a.75.75 0 00-1.06 1.06L8.94 10l-1.72 1.72a.75.75 0 101.06 1.06L10 11.06l1.72 1.72a.75.75 0 101.06-1.06L11.06 10l1.72-1.72a.75.75 0 00-1.06-1.06L10 8.94 8.28 7.22z"/></svg>
+                            <span class="text-ash">Revenue leaks from underbilled services and unoptimized contracts</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 mt-0.5 flex-shrink-0 text-heart/60" fill="currentColor" viewBox="0 0 20 20"><path d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.28 7.22a.75.75 0 00-1.06 1.06L8.94 10l-1.72 1.72a.75.75 0 101.06 1.06L10 11.06l1.72 1.72a.75.75 0 101.06-1.06L11.06 10l1.72-1.72a.75.75 0 00-1.06-1.06L10 8.94 8.28 7.22z"/></svg>
+                            <span class="text-ash">Loan covenants breached due to poor cash flow monitoring</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 mt-0.5 flex-shrink-0 text-heart/60" fill="currentColor" viewBox="0 0 20 20"><path d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.28 7.22a.75.75 0 00-1.06 1.06L8.94 10l-1.72 1.72a.75.75 0 101.06 1.06L10 11.06l1.72 1.72a.75.75 0 101.06-1.06L11.06 10l1.72-1.72a.75.75 0 00-1.06-1.06L10 8.94 8.28 7.22z"/></svg>
+                            <span class="text-ash">Compliance risks from outdated regulatory knowledge</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Solution -->
+                <div class="bg-charcoal rounded-2xl p-8 lg:p-10 border border-emerald/20 fade-in-up fade-delay-2">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-lg bg-emerald/10 flex items-center justify-center">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2FBF71" stroke-width="2" stroke-linecap="round">
+                                <path d="M3 12h4l3-9 4 18 3-9h4"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-serif font-semibold text-emerald">With Lev Consulting</h3>
+                    </div>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 mt-0.5 flex-shrink-0 text-emerald" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd"/></svg>
+                            <span class="text-bone">Institutional-grade financial reporting delivered on schedule</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 mt-0.5 flex-shrink-0 text-emerald" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd"/></svg>
+                            <span class="text-bone">Investor-ready presentations that build lasting confidence</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 mt-0.5 flex-shrink-0 text-emerald" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd"/></svg>
+                            <span class="text-bone">Average $200K+ in identified savings per facility</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 mt-0.5 flex-shrink-0 text-emerald" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd"/></svg>
+                            <span class="text-bone">Proactive bank covenant monitoring and compliance</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 mt-0.5 flex-shrink-0 text-emerald" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd"/></svg>
+                            <span class="text-bone">Healthcare-specialized team that speaks your industry's language</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== SERVICES — TABBED ======================== -->
+    <section class="py-24 lg:py-32 bg-charcoal/50" id="services">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in-up">
+                <p class="text-sm font-mono text-emerald uppercase tracking-widest mb-4">What We Do</p>
+                <h2 class="text-3xl lg:text-5xl font-serif font-bold">Four Pillars of Financial Excellence</h2>
+            </div>
+
+            <div class="grid lg:grid-cols-[300px_1fr] gap-8 lg:gap-12 fade-in-up">
+                <!-- Tabs -->
+                <div class="flex lg:flex-col gap-2 overflow-x-auto lg:overflow-visible">
+                    <button class="service-tab active text-left px-5 py-4 rounded-lg whitespace-nowrap lg:whitespace-normal" data-tab="audit">
+                        <p class="font-semibold text-bone text-sm lg:text-base">Audit & Financial Review</p>
+                        <p class="text-xs text-ash mt-1 hidden lg:block">Comprehensive facility audits</p>
+                    </button>
+                    <button class="service-tab text-left px-5 py-4 rounded-lg whitespace-nowrap lg:whitespace-normal" data-tab="reporting">
+                        <p class="font-semibold text-bone text-sm lg:text-base">Reporting & Presentations</p>
+                        <p class="text-xs text-ash mt-1 hidden lg:block">Institutional-grade financials</p>
+                    </button>
+                    <button class="service-tab text-left px-5 py-4 rounded-lg whitespace-nowrap lg:whitespace-normal" data-tab="optimization">
+                        <p class="font-semibold text-bone text-sm lg:text-base">Cost & Revenue Optimization</p>
+                        <p class="text-xs text-ash mt-1 hidden lg:block">Maximize every dollar</p>
+                    </button>
+                    <button class="service-tab text-left px-5 py-4 rounded-lg whitespace-nowrap lg:whitespace-normal" data-tab="compliance">
+                        <p class="font-semibold text-bone text-sm lg:text-base">Bank Compliance & Loans</p>
+                        <p class="text-xs text-ash mt-1 hidden lg:block">Protect lending relationships</p>
+                    </button>
+                </div>
+
+                <!-- Panels -->
+                <div class="relative min-h-[320px]">
+                    <!-- Audit -->
+                    <div id="panel-audit" class="tab-panel active">
+                        <div class="bg-obsidian rounded-2xl p-8 lg:p-10 border border-border">
+                            <div class="w-12 h-12 rounded-xl bg-emerald/10 flex items-center justify-center mb-6">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2FBF71" stroke-width="2" stroke-linecap="round"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+                            </div>
+                            <h3 class="text-2xl font-serif font-bold mb-4">Audit & Financial Review</h3>
+                            <p class="text-ash leading-relaxed mb-6">We go line by line through your facility's financials to uncover inefficiencies, billing errors, and hidden opportunities. Our audits have identified an average of $200K+ in savings per facility.</p>
+                            <div class="grid sm:grid-cols-3 gap-4 mb-6">
+                                <div class="bg-charcoal rounded-lg px-4 py-3">
+                                    <p class="text-xs text-ash font-mono uppercase">Revenue Audit</p>
+                                    <p class="text-sm text-bone mt-1">Billing accuracy review</p>
+                                </div>
+                                <div class="bg-charcoal rounded-lg px-4 py-3">
+                                    <p class="text-xs text-ash font-mono uppercase">Expense Audit</p>
+                                    <p class="text-sm text-bone mt-1">Cost reduction analysis</p>
+                                </div>
+                                <div class="bg-charcoal rounded-lg px-4 py-3">
+                                    <p class="text-xs text-ash font-mono uppercase">Compliance Check</p>
+                                    <p class="text-sm text-bone mt-1">Regulatory alignment</p>
+                                </div>
+                            </div>
+                            <a href="service-audit.html" class="inline-flex items-center gap-2 text-emerald font-medium hover:gap-3 transition-all">
+                                Learn more
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Reporting -->
+                    <div id="panel-reporting" class="tab-panel">
+                        <div class="bg-obsidian rounded-2xl p-8 lg:p-10 border border-border">
+                            <div class="w-12 h-12 rounded-xl bg-gold/10 flex items-center justify-center mb-6">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E8B931" stroke-width="2" stroke-linecap="round"><path d="M16 8v8m-4-5v5m-4-2v2m-2 4h12a2 2 0 002-2V5a2 2 0 00-2-2H6a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                            </div>
+                            <h3 class="text-2xl font-serif font-bold mb-4">Reporting & Investor Presentations</h3>
+                            <p class="text-ash leading-relaxed mb-6">Transform raw financial data into clear, compelling narratives that give investors confidence. We deliver polished monthly, quarterly, and annual reports formatted to institutional standards.</p>
+                            <div class="grid sm:grid-cols-3 gap-4 mb-6">
+                                <div class="bg-charcoal rounded-lg px-4 py-3">
+                                    <p class="text-xs text-ash font-mono uppercase">Monthly P&L</p>
+                                    <p class="text-sm text-bone mt-1">Detailed breakdowns</p>
+                                </div>
+                                <div class="bg-charcoal rounded-lg px-4 py-3">
+                                    <p class="text-xs text-ash font-mono uppercase">Board Decks</p>
+                                    <p class="text-sm text-bone mt-1">Presentation-ready</p>
+                                </div>
+                                <div class="bg-charcoal rounded-lg px-4 py-3">
+                                    <p class="text-xs text-ash font-mono uppercase">KPI Dashboards</p>
+                                    <p class="text-sm text-bone mt-1">Real-time metrics</p>
+                                </div>
+                            </div>
+                            <a href="services.html#reporting" class="inline-flex items-center gap-2 text-emerald font-medium hover:gap-3 transition-all">
+                                Learn more
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Optimization -->
+                    <div id="panel-optimization" class="tab-panel">
+                        <div class="bg-obsidian rounded-2xl p-8 lg:p-10 border border-border">
+                            <div class="w-12 h-12 rounded-xl bg-emerald/10 flex items-center justify-center mb-6">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2FBF71" stroke-width="2" stroke-linecap="round"><path d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+                            </div>
+                            <h3 class="text-2xl font-serif font-bold mb-4">Cost & Revenue Optimization</h3>
+                            <p class="text-ash leading-relaxed mb-6">We analyze every revenue stream and cost center to maximize your facility's profitability. From vendor renegotiation to Medicaid reimbursement optimization, we leave no dollar on the table.</p>
+                            <div class="grid sm:grid-cols-3 gap-4 mb-6">
+                                <div class="bg-charcoal rounded-lg px-4 py-3">
+                                    <p class="text-xs text-ash font-mono uppercase">Vendor Contracts</p>
+                                    <p class="text-sm text-bone mt-1">Renegotiation & savings</p>
+                                </div>
+                                <div class="bg-charcoal rounded-lg px-4 py-3">
+                                    <p class="text-xs text-ash font-mono uppercase">Revenue Capture</p>
+                                    <p class="text-sm text-bone mt-1">Billing optimization</p>
+                                </div>
+                                <div class="bg-charcoal rounded-lg px-4 py-3">
+                                    <p class="text-xs text-ash font-mono uppercase">Staffing Models</p>
+                                    <p class="text-sm text-bone mt-1">Labor cost efficiency</p>
+                                </div>
+                            </div>
+                            <a href="service-optimization.html" class="inline-flex items-center gap-2 text-emerald font-medium hover:gap-3 transition-all">
+                                Learn more
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Compliance -->
+                    <div id="panel-compliance" class="tab-panel">
+                        <div class="bg-obsidian rounded-2xl p-8 lg:p-10 border border-border">
+                            <div class="w-12 h-12 rounded-xl bg-gold/10 flex items-center justify-center mb-6">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E8B931" stroke-width="2" stroke-linecap="round"><path d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+                            </div>
+                            <h3 class="text-2xl font-serif font-bold mb-4">Bank Compliance & Loan Monitoring</h3>
+                            <p class="text-ash leading-relaxed mb-6">Stay ahead of your lender's requirements with continuous covenant monitoring, proactive communication, and the documentation that keeps your banking relationships strong.</p>
+                            <div class="grid sm:grid-cols-3 gap-4 mb-6">
+                                <div class="bg-charcoal rounded-lg px-4 py-3">
+                                    <p class="text-xs text-ash font-mono uppercase">Covenant Tracking</p>
+                                    <p class="text-sm text-bone mt-1">Real-time monitoring</p>
+                                </div>
+                                <div class="bg-charcoal rounded-lg px-4 py-3">
+                                    <p class="text-xs text-ash font-mono uppercase">Cash Flow</p>
+                                    <p class="text-sm text-bone mt-1">Forecasting & alerts</p>
+                                </div>
+                                <div class="bg-charcoal rounded-lg px-4 py-3">
+                                    <p class="text-xs text-ash font-mono uppercase">Lender Reports</p>
+                                    <p class="text-sm text-bone mt-1">Bank-ready packages</p>
+                                </div>
+                            </div>
+                            <a href="services.html#bank-compliance" class="inline-flex items-center gap-2 text-emerald font-medium hover:gap-3 transition-all">
+                                Learn more
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== THE "LEV" STORY ======================== -->
+    <section class="py-24 lg:py-32 relative overflow-hidden">
+        <!-- Hebrew watermark -->
+        <div class="absolute inset-0 flex items-center justify-center pointer-events-none select-none">
+            <span class="text-[20rem] lg:text-[28rem] font-serif text-bone/[0.02] leading-none">לב</span>
+        </div>
+
+        <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center relative z-10 fade-in-up">
+            <p class="text-sm font-mono text-gold uppercase tracking-widest mb-6">Our Philosophy</p>
+            <h2 class="text-3xl lg:text-5xl font-serif font-bold mb-8">
+                <span class="text-gold">"Lev"</span> Means Heart
+            </h2>
+            <p class="text-lg lg:text-xl text-ash leading-relaxed mb-8 max-w-2xl mx-auto">
+                In Hebrew, "Lev" means heart. It's more than our name — it's our promise.
+                We bring heart to the numbers, treating your facility's finances with the
+                same care and dedication you bring to patient care.
+            </p>
+            <blockquote class="text-xl lg:text-2xl font-serif italic text-bone/90 border-l-4 border-gold pl-6 text-left max-w-xl mx-auto">
+                "We don't just manage your books. We become the financial heartbeat of your operation."
+            </blockquote>
+            <p class="text-sm text-ash mt-4 max-w-xl mx-auto text-left pl-6">— Mendy Levine, Founder</p>
+        </div>
+    </section>
+
+    <!-- ======================== RESULTS / IMPACT ======================== -->
+    <section class="py-24 lg:py-32 bg-charcoal/50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in-up">
+                <p class="text-sm font-mono text-emerald uppercase tracking-widest mb-4">Proven Results</p>
+                <h2 class="text-3xl lg:text-5xl font-serif font-bold">Real Impact, Real Numbers</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 lg:gap-8">
+                <div class="card-glow bg-charcoal rounded-2xl p-8 border border-border fade-in-up">
+                    <p class="text-xs font-mono text-ash uppercase tracking-wider mb-2">120-Bed Skilled Nursing</p>
+                    <p class="text-4xl font-mono font-bold text-emerald mb-3">$420K</p>
+                    <p class="text-sm text-ash leading-relaxed">Annual savings identified through vendor renegotiation, staffing model optimization, and revenue capture improvements across a single facility.</p>
+                </div>
+                <div class="card-glow bg-charcoal rounded-2xl p-8 border border-border fade-in-up fade-delay-1">
+                    <p class="text-xs font-mono text-ash uppercase tracking-wider mb-2">Multi-Facility Portfolio</p>
+                    <p class="text-4xl font-mono font-bold text-gold mb-3">47%</p>
+                    <p class="text-sm text-ash leading-relaxed">Improvement in investor reporting turnaround time. Monthly reports delivered within 5 business days of period close, every single month.</p>
+                </div>
+                <div class="card-glow bg-charcoal rounded-2xl p-8 border border-border fade-in-up fade-delay-2">
+                    <p class="text-xs font-mono text-ash uppercase tracking-wider mb-2">150-Bed Long-Term Care</p>
+                    <p class="text-4xl font-mono font-bold text-emerald mb-3">$1.2M</p>
+                    <p class="text-sm text-ash leading-relaxed">Cumulative impact over 3 years through systematic cost optimization, reimbursement maximization, and proactive bank covenant management.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== TESTIMONIALS (LIGHT SECTION) ======================== -->
+    <section class="py-24 lg:py-32 bg-bone text-obsidian">
+        <div class="max-w-4xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-12 fade-in-up">
+                <p class="text-sm font-mono text-emerald-dark uppercase tracking-widest mb-4">Client Voices</p>
+                <h2 class="text-3xl lg:text-5xl font-serif font-bold text-obsidian">What Our Clients Say</h2>
+            </div>
+
+            <div class="relative min-h-[250px]">
+                <div class="testimonial-slide active">
+                    <div class="text-center">
+                        <svg class="w-10 h-10 mx-auto mb-6 text-emerald/30" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+                        <blockquote class="text-xl lg:text-2xl font-serif italic text-obsidian/90 leading-relaxed max-w-2xl mx-auto mb-6">
+                            "Lev Consulting transformed our financial operations. Within 90 days, they identified over $300K in savings we didn't know existed and completely rebuilt our investor reporting."
+                        </blockquote>
+                        <p class="font-semibold text-obsidian">David Greenfield</p>
+                        <p class="text-sm text-ash">Managing Partner, Greenfield Healthcare Group</p>
+                    </div>
+                </div>
+
+                <div class="testimonial-slide">
+                    <div class="text-center">
+                        <svg class="w-10 h-10 mx-auto mb-6 text-emerald/30" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+                        <blockquote class="text-xl lg:text-2xl font-serif italic text-obsidian/90 leading-relaxed max-w-2xl mx-auto mb-6">
+                            "Having Lev on our team gave our investors the confidence they needed. The quality of reporting went from basic spreadsheets to institutional-grade presentations practically overnight."
+                        </blockquote>
+                        <p class="font-semibold text-obsidian">Sarah Katz</p>
+                        <p class="text-sm text-ash">CEO, Northeast Senior Living</p>
+                    </div>
+                </div>
+
+                <div class="testimonial-slide">
+                    <div class="text-center">
+                        <svg class="w-10 h-10 mx-auto mb-6 text-emerald/30" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+                        <blockquote class="text-xl lg:text-2xl font-serif italic text-obsidian/90 leading-relaxed max-w-2xl mx-auto mb-6">
+                            "They caught a covenant breach risk three months before it would have happened. That kind of proactive monitoring is worth every penny and then some."
+                        </blockquote>
+                        <p class="font-semibold text-obsidian">Michael Chen</p>
+                        <p class="text-sm text-ash">CFO, Pacific Care Partners</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex justify-center gap-3 mt-8">
+                <button class="testimonial-dot w-2.5 h-2.5 rounded-full bg-obsidian/20 active" data-index="0" aria-label="Testimonial 1"></button>
+                <button class="testimonial-dot w-2.5 h-2.5 rounded-full bg-obsidian/20" data-index="1" aria-label="Testimonial 2"></button>
+                <button class="testimonial-dot w-2.5 h-2.5 rounded-full bg-obsidian/20" data-index="2" aria-label="Testimonial 3"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== PRICING ======================== -->
+    <section class="py-24 lg:py-32" id="pricing">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in-up">
+                <p class="text-sm font-mono text-emerald uppercase tracking-widest mb-4">Investment</p>
+                <h2 class="text-3xl lg:text-5xl font-serif font-bold">Flexible Plans, Clear Value</h2>
+                <p class="text-ash mt-4 max-w-xl mx-auto">Every plan is tailored to your facility's needs. No hidden fees, no surprises — just transparent partnership.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 lg:gap-8 items-start">
+                <!-- Foundation -->
+                <div class="bg-charcoal rounded-2xl p-8 border border-border fade-in-up">
+                    <p class="text-sm font-mono text-ash uppercase tracking-wider">Foundation</p>
+                    <p class="text-3xl font-mono font-bold text-bone mt-2 mb-1">Custom</p>
+                    <p class="text-sm text-ash mb-8">For single facilities getting started</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-3">
+                            <svg class="w-4 h-4 text-emerald flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            <span class="text-sm text-ash">Monthly financial review</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <svg class="w-4 h-4 text-emerald flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            <span class="text-sm text-ash">Basic investor reporting</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <svg class="w-4 h-4 text-emerald flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            <span class="text-sm text-ash">Quarterly strategy call</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <svg class="w-4 h-4 text-emerald flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            <span class="text-sm text-ash">Bank covenant monitoring</span>
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="block text-center px-6 py-3 border border-border text-bone rounded-lg hover:border-emerald/40 hover:bg-emerald/5 transition-all text-sm font-medium">
+                        Get a Quote
+                    </a>
+                </div>
+
+                <!-- Growth (Popular) -->
+                <div class="pricing-popular bg-charcoal rounded-2xl p-8 relative fade-in-up fade-delay-1 lg:-mt-4">
+                    <div class="absolute -top-3 left-1/2 -translate-x-1/2 px-4 py-1 bg-gold text-obsidian text-xs font-mono font-bold rounded-full uppercase tracking-wider">
+                        Most Popular
+                    </div>
+                    <p class="text-sm font-mono text-emerald uppercase tracking-wider">Growth</p>
+                    <p class="text-3xl font-mono font-bold text-bone mt-2 mb-1">Custom</p>
+                    <p class="text-sm text-ash mb-8">For growing portfolios needing full-service CFO</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-3">
+                            <svg class="w-4 h-4 text-emerald flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            <span class="text-sm text-bone">Everything in Foundation</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <svg class="w-4 h-4 text-emerald flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            <span class="text-sm text-bone">Comprehensive audit program</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <svg class="w-4 h-4 text-emerald flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            <span class="text-sm text-bone">Cost & revenue optimization</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <svg class="w-4 h-4 text-emerald flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            <span class="text-sm text-bone">Monthly strategy sessions</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <svg class="w-4 h-4 text-emerald flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            <span class="text-sm text-bone">Investor-ready presentations</span>
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="block text-center px-6 py-3 bg-emerald text-obsidian rounded-lg hover:bg-emerald-light transition-all text-sm font-semibold hover:shadow-[0_0_24px_rgba(47,191,113,0.3)]">
+                        Get a Quote
+                    </a>
+                </div>
+
+                <!-- Enterprise -->
+                <div class="bg-charcoal rounded-2xl p-8 border border-border fade-in-up fade-delay-2">
+                    <p class="text-sm font-mono text-ash uppercase tracking-wider">Enterprise</p>
+                    <p class="text-3xl font-mono font-bold text-bone mt-2 mb-1">Custom</p>
+                    <p class="text-sm text-ash mb-8">For large portfolios needing a full finance team</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-3">
+                            <svg class="w-4 h-4 text-emerald flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            <span class="text-sm text-ash">Everything in Growth</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <svg class="w-4 h-4 text-emerald flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            <span class="text-sm text-ash">Dedicated CFO team</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <svg class="w-4 h-4 text-emerald flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            <span class="text-sm text-ash">Multi-entity consolidation</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <svg class="w-4 h-4 text-emerald flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            <span class="text-sm text-ash">M&A financial diligence</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <svg class="w-4 h-4 text-emerald flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            <span class="text-sm text-ash">24/7 priority support</span>
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="block text-center px-6 py-3 border border-border text-bone rounded-lg hover:border-emerald/40 hover:bg-emerald/5 transition-all text-sm font-medium">
+                        Contact Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== FINAL CTA ======================== -->
+    <section class="emerald-gradient py-20 lg:py-24">
+        <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center">
+            <h2 class="text-3xl lg:text-5xl font-serif font-bold text-white mb-6">
+                Ready to Put Heart Into<br>Your Finances?
+            </h2>
+            <p class="text-lg text-white/80 mb-4">Let's discuss how Lev Consulting can transform your facility's financial operations.</p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8">
+                <p class="font-mono text-white/90">
+                    <a href="tel:516-551-3191" class="hover:text-white transition-colors">516-551-3191</a>
+                </p>
+                <span class="hidden sm:block text-white/40">|</span>
+                <p class="font-mono text-white/90">
+                    <a href="mailto:levconsultingllc@gmail.com" class="hover:text-white transition-colors">levconsultingllc@gmail.com</a>
+                </p>
+            </div>
+            <a href="contact.html" class="inline-block px-10 py-4 bg-white text-emerald-dark font-semibold rounded-lg hover:bg-bone transition-colors text-lg">
+                Get Started
+            </a>
+        </div>
+    </section>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="bg-obsidian pt-16 pb-8 border-t border-border">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-10 mb-12">
+                <div>
+                    <a href="index.html" class="flex items-center gap-3 mb-4">
+                        <div class="w-8 h-8 rounded-lg bg-emerald/10 border border-emerald/20 flex items-center justify-center">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2FBF71" stroke-width="2" stroke-linecap="round">
+                                <path d="M3 12h4l3-9 4 18 3-9h4"/>
+                            </svg>
+                        </div>
+                        <span class="text-lg font-serif font-bold text-bone">Lev Consulting</span>
+                    </a>
+                    <p class="text-sm text-ash leading-relaxed">
+                        The heart of your finances. Outsourced CFO services built exclusively for nursing homes.
+                    </p>
+                </div>
+                <div>
+                    <p class="text-sm font-semibold text-bone uppercase tracking-wider mb-4">Services</p>
+                    <ul class="space-y-2">
+                        <li><a href="service-audit.html" class="text-sm text-ash hover:text-emerald transition-colors">Audit & Financial Review</a></li>
+                        <li><a href="services.html#reporting" class="text-sm text-ash hover:text-emerald transition-colors">Investor Reporting</a></li>
+                        <li><a href="service-optimization.html" class="text-sm text-ash hover:text-emerald transition-colors">Cost Optimization</a></li>
+                        <li><a href="services.html#bank-compliance" class="text-sm text-ash hover:text-emerald transition-colors">Bank Compliance</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="text-sm font-semibold text-bone uppercase tracking-wider mb-4">Company</p>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-sm text-ash hover:text-emerald transition-colors">About</a></li>
+                        <li><a href="benefits.html" class="text-sm text-ash hover:text-emerald transition-colors">Benefits</a></li>
+                        <li><a href="blog.html" class="text-sm text-ash hover:text-emerald transition-colors">Insights</a></li>
+                        <li><a href="contact.html" class="text-sm text-ash hover:text-emerald transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="text-sm font-semibold text-bone uppercase tracking-wider mb-4">Get in Touch</p>
+                    <ul class="space-y-2">
+                        <li><a href="tel:516-551-3191" class="text-sm text-ash hover:text-emerald transition-colors font-mono">516-551-3191</a></li>
+                        <li><a href="mailto:levconsultingllc@gmail.com" class="text-sm text-ash hover:text-emerald transition-colors">levconsultingllc@gmail.com</a></li>
+                        <li class="text-sm text-ash">Woodmere, NY</li>
+                        <li class="text-sm text-ash">Serving facilities nationwide</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-heartbeat mb-8"></div>
+
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-ash">
+                <p>&copy; 2025 Lev Consulting LLC. All rights reserved.</p>
+                <p>The Heart of Your Finances</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

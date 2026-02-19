@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Lev Consulting — The Heart of Your Finances</title>
+    <meta name="description" content="Get in touch with Lev Consulting. Schedule a free consultation for outsourced CFO services built exclusively for nursing homes and healthcare facilities.">
+    <meta property="og:title" content="Contact Lev Consulting — Free Consultation">
+    <meta property="og:description" content="Schedule a free consultation. Expert outsourced CFO services for nursing homes and healthcare operators.">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian:  { DEFAULT: '#0D1117', light: '#161B22' },
+                        charcoal:  '#161B22',
+                        emerald:   { DEFAULT: '#2FBF71', light: '#34D67E', dark: '#1F7A54' },
+                        gold:      '#E8B931',
+                        heart:     '#E04040',
+                        bone:      '#F0EDE8',
+                        ash:       '#8B949E',
+                        border:    '#30363D',
+                    },
+                    fontFamily: {
+                        serif:  ['Playfair Display', 'Georgia', 'serif'],
+                        sans:   ['Inter', 'system-ui', 'sans-serif'],
+                        mono:   ['JetBrains Mono', 'monospace'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Schema.org ContactPage -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ContactPage",
+        "name": "Contact Lev Consulting",
+        "description": "Schedule a free consultation for outsourced CFO services for nursing homes and healthcare operators",
+        "mainEntity": {
+            "@type": "ProfessionalService",
+            "name": "Lev Consulting",
+            "telephone": "+1-516-551-3191",
+            "email": "levconsultingllc@gmail.com",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Woodmere",
+                "addressRegion": "NY",
+                "addressCountry": "US"
+            },
+            "areaServed": "US",
+            "openingHours": "Mo-Fr 09:00-18:00"
+        }
+    }
+    </script>
+</head>
+<body class="bg-obsidian text-bone font-sans antialiased">
+
+    <!-- ======================== HEADER ======================== -->
+    <header id="main-header" class="fixed top-0 left-0 right-0 z-50 bg-obsidian/80 backdrop-blur-sm">
+        <nav class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-lg bg-emerald/10 border border-emerald/20 flex items-center justify-center group-hover:bg-emerald/20 transition-colors">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2FBF71" stroke-width="2" stroke-linecap="round">
+                            <path d="M3 12h4l3-9 4 18 3-9h4"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="text-lg font-serif font-bold text-bone tracking-wide">Lev</span>
+                        <span class="text-lg font-serif font-light text-ash ml-1">Consulting</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="services.html" class="text-sm text-ash hover:text-bone transition-colors">Services</a>
+                    <a href="benefits.html" class="text-sm text-ash hover:text-bone transition-colors">Benefits</a>
+                    <a href="about.html" class="text-sm text-ash hover:text-bone transition-colors">About</a>
+                    <a href="blog.html" class="text-sm text-ash hover:text-bone transition-colors">Insights</a>
+                    <a href="contact.html" class="text-sm text-bone transition-colors">Contact</a>
+                    <a href="contact.html" class="ml-2 px-5 py-2.5 bg-emerald text-obsidian text-sm font-semibold rounded-lg hover:bg-emerald-light transition-colors">
+                        Get Started
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden text-bone p-2" aria-expanded="false" aria-label="Toggle menu">
+                    <svg class="menu-open w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                    <svg class="menu-close w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden lg:hidden pb-6 border-t border-border mt-2 pt-4">
+                <div class="flex flex-col gap-4">
+                    <a href="services.html" class="text-ash hover:text-bone transition-colors">Services</a>
+                    <a href="benefits.html" class="text-ash hover:text-bone transition-colors">Benefits</a>
+                    <a href="about.html" class="text-ash hover:text-bone transition-colors">About</a>
+                    <a href="blog.html" class="text-ash hover:text-bone transition-colors">Insights</a>
+                    <a href="contact.html" class="text-bone transition-colors">Contact</a>
+                    <a href="contact.html" class="mt-2 px-5 py-2.5 bg-emerald text-obsidian text-sm font-semibold rounded-lg text-center hover:bg-emerald-light transition-colors">
+                        Get Started
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ======================== HERO ======================== -->
+    <section class="relative pt-32 pb-16 lg:pt-40 lg:pb-20 overflow-hidden">
+        <!-- Background glow -->
+        <div class="absolute inset-0 pointer-events-none">
+            <div class="absolute top-1/3 left-1/2 -translate-x-1/2 w-[700px] h-[400px] bg-emerald/5 rounded-full blur-[120px]"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+            <!-- Breadcrumb -->
+            <nav class="flex items-center gap-2 text-sm text-ash mb-8 fade-in-up" aria-label="Breadcrumb">
+                <a href="index.html" class="hover:text-bone transition-colors">Home</a>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+                <span class="text-bone">Contact</span>
+            </nav>
+
+            <div class="text-center max-w-3xl mx-auto fade-in-up">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold leading-[1.1] mb-6">
+                    Let's Start the <span class="text-emerald">Conversation</span>
+                </h1>
+                <p class="text-lg lg:text-xl text-ash leading-relaxed max-w-2xl mx-auto">
+                    Taking the first step toward financial clarity is easier than you think. Reach out today and discover how a dedicated CFO partner can transform your facility's financial future.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== CONTACT FORM + SIDEBAR ======================== -->
+    <section class="py-16 lg:py-24">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid lg:grid-cols-5 gap-12 lg:gap-16">
+
+                <!-- LEFT: Contact Form (3 cols) -->
+                <div class="lg:col-span-3 fade-in-up">
+                    <form id="contact-form" class="space-y-6" novalidate>
+
+                        <!-- Full Name -->
+                        <div>
+                            <label for="full-name" class="block text-sm font-semibold text-bone mb-2">Full Name <span class="text-heart">*</span></label>
+                            <input type="text" id="full-name" name="full_name" required placeholder="John Smith"
+                                   class="form-input-dark w-full px-4 py-3.5 bg-charcoal border border-border rounded-lg text-bone placeholder-ash/50 focus:border-emerald focus:ring-1 focus:ring-emerald/30 outline-none transition-all">
+                            <span class="form-error hidden text-sm text-heart mt-1.5 block">Please enter your full name.</span>
+                        </div>
+
+                        <!-- Email Address -->
+                        <div>
+                            <label for="email" class="block text-sm font-semibold text-bone mb-2">Email Address <span class="text-heart">*</span></label>
+                            <input type="email" id="email" name="email" required placeholder="john@facility.com"
+                                   class="form-input-dark w-full px-4 py-3.5 bg-charcoal border border-border rounded-lg text-bone placeholder-ash/50 focus:border-emerald focus:ring-1 focus:ring-emerald/30 outline-none transition-all">
+                            <span class="form-error hidden text-sm text-heart mt-1.5 block">Please enter a valid email address.</span>
+                        </div>
+
+                        <!-- Phone Number -->
+                        <div>
+                            <label for="phone" class="block text-sm font-semibold text-bone mb-2">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567"
+                                   class="form-input-dark w-full px-4 py-3.5 bg-charcoal border border-border rounded-lg text-bone placeholder-ash/50 focus:border-emerald focus:ring-1 focus:ring-emerald/30 outline-none transition-all">
+                            <span class="form-error hidden text-sm text-heart mt-1.5 block">Please enter a valid phone number.</span>
+                        </div>
+
+                        <!-- Facility Name -->
+                        <div>
+                            <label for="facility-name" class="block text-sm font-semibold text-bone mb-2">Facility Name</label>
+                            <input type="text" id="facility-name" name="facility_name" placeholder="e.g. Sunrise Skilled Nursing"
+                                   class="form-input-dark w-full px-4 py-3.5 bg-charcoal border border-border rounded-lg text-bone placeholder-ash/50 focus:border-emerald focus:ring-1 focus:ring-emerald/30 outline-none transition-all">
+                            <span class="form-error hidden text-sm text-heart mt-1.5 block"></span>
+                        </div>
+
+                        <!-- Two-column: Facilities + Service Interest -->
+                        <div class="grid sm:grid-cols-2 gap-6">
+                            <!-- Number of Facilities -->
+                            <div>
+                                <label for="num-facilities" class="block text-sm font-semibold text-bone mb-2">Number of Facilities</label>
+                                <select id="num-facilities" name="num_facilities"
+                                        class="form-input-dark w-full px-4 py-3.5 bg-charcoal border border-border rounded-lg text-bone focus:border-emerald focus:ring-1 focus:ring-emerald/30 outline-none transition-all appearance-none"
+                                        style="background-image: url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%238B949E' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E&quot;); background-repeat: no-repeat; background-position: right 12px center;">
+                                    <option value="">Select...</option>
+                                    <option value="1">1</option>
+                                    <option value="2-5">2-5</option>
+                                    <option value="6-10">6-10</option>
+                                    <option value="11-25">11-25</option>
+                                    <option value="25+">25+</option>
+                                </select>
+                                <span class="form-error hidden text-sm text-heart mt-1.5 block"></span>
+                            </div>
+
+                            <!-- Service Interest -->
+                            <div>
+                                <label for="service-interest" class="block text-sm font-semibold text-bone mb-2">Service Interest</label>
+                                <select id="service-interest" name="service_interest"
+                                        class="form-input-dark w-full px-4 py-3.5 bg-charcoal border border-border rounded-lg text-bone focus:border-emerald focus:ring-1 focus:ring-emerald/30 outline-none transition-all appearance-none"
+                                        style="background-image: url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%238B949E' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E&quot;); background-repeat: no-repeat; background-position: right 12px center;">
+                                    <option value="">Select...</option>
+                                    <option value="audit-review">Audit & Financial Review</option>
+                                    <option value="reporting">Reporting & Investor Presentations</option>
+                                    <option value="optimization">Cost & Revenue Optimization</option>
+                                    <option value="compliance">Bank Compliance & Loan Monitoring</option>
+                                    <option value="full-cfo">Full CFO Services</option>
+                                    <option value="not-sure">Not Sure Yet</option>
+                                </select>
+                                <span class="form-error hidden text-sm text-heart mt-1.5 block"></span>
+                            </div>
+                        </div>
+
+                        <!-- Message -->
+                        <div>
+                            <label for="message" class="block text-sm font-semibold text-bone mb-2">Message <span class="text-heart">*</span></label>
+                            <textarea id="message" name="message" rows="5" required
+                                      placeholder="Tell us about your facility and what you're looking for..."
+                                      class="form-input-dark w-full px-4 py-3.5 bg-charcoal border border-border rounded-lg text-bone placeholder-ash/50 focus:border-emerald focus:ring-1 focus:ring-emerald/30 outline-none transition-all resize-vertical"></textarea>
+                            <span class="form-error hidden text-sm text-heart mt-1.5 block">Please enter a message.</span>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div>
+                            <button type="submit" class="w-full px-8 py-4 bg-emerald text-obsidian font-semibold rounded-lg hover:bg-emerald-light transition-all hover:shadow-[0_0_24px_rgba(47,191,113,0.3)] text-lg">
+                                Send Message
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Success Message (hidden by default) -->
+                    <div id="form-success" class="hidden mt-8">
+                        <div class="bg-emerald/10 border border-emerald/20 rounded-2xl p-8 md:p-12 text-center">
+                            <div class="w-16 h-16 bg-emerald rounded-full flex items-center justify-center mx-auto mb-6">
+                                <svg class="w-8 h-8 text-obsidian" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-serif font-bold text-bone mb-3">Thank You!</h3>
+                            <p class="text-lg text-ash leading-relaxed">We'll be in touch within 24 hours. We look forward to learning more about your facility.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT: Contact Info Sidebar (2 cols) -->
+                <div class="lg:col-span-2 fade-in-up fade-delay-2">
+                    <div class="bg-charcoal rounded-2xl p-8 border border-border sticky top-28">
+                        <h3 class="text-xl font-serif font-bold text-bone mb-8">Get in Touch Directly</h3>
+
+                        <ul class="space-y-6 mb-8">
+                            <!-- Phone -->
+                            <li>
+                                <a href="tel:516-551-3191" class="flex items-start gap-4 group">
+                                    <div class="w-11 h-11 rounded-xl bg-emerald/10 border border-emerald/20 flex items-center justify-center flex-shrink-0 group-hover:bg-emerald/20 transition-colors">
+                                        <svg class="w-5 h-5 text-emerald" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <span class="block text-sm text-ash mb-0.5">Phone</span>
+                                        <span class="block font-mono text-bone group-hover:text-emerald transition-colors">516-551-3191</span>
+                                    </div>
+                                </a>
+                            </li>
+
+                            <!-- Email -->
+                            <li>
+                                <a href="mailto:levconsultingllc@gmail.com" class="flex items-start gap-4 group">
+                                    <div class="w-11 h-11 rounded-xl bg-emerald/10 border border-emerald/20 flex items-center justify-center flex-shrink-0 group-hover:bg-emerald/20 transition-colors">
+                                        <svg class="w-5 h-5 text-emerald" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <span class="block text-sm text-ash mb-0.5">Email</span>
+                                        <span class="block text-bone group-hover:text-emerald transition-colors text-sm">levconsultingllc@gmail.com</span>
+                                    </div>
+                                </a>
+                            </li>
+
+                            <!-- Location -->
+                            <li class="flex items-start gap-4">
+                                <div class="w-11 h-11 rounded-xl bg-emerald/10 border border-emerald/20 flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-5 h-5 text-emerald" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="block text-sm text-ash mb-0.5">Location</span>
+                                    <span class="block text-bone">Woodmere, NY</span>
+                                </div>
+                            </li>
+
+                            <!-- Hours -->
+                            <li class="flex items-start gap-4">
+                                <div class="w-11 h-11 rounded-xl bg-emerald/10 border border-emerald/20 flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-5 h-5 text-emerald" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="block text-sm text-ash mb-0.5">Hours</span>
+                                    <span class="block text-bone">Monday&ndash;Friday, 9am&ndash;6pm EST</span>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <!-- Nationwide note -->
+                        <div class="border-t border-border pt-6 mb-8">
+                            <p class="text-sm text-ash leading-relaxed">
+                                <svg class="w-4 h-4 inline-block text-emerald mr-1 -mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                                Serving facilities nationwide. Our work is conducted remotely with on-site visits as needed.
+                            </p>
+                        </div>
+
+                        <!-- Trust Badges -->
+                        <div class="grid grid-cols-1 gap-3">
+                            <div class="flex items-center gap-3 bg-obsidian rounded-lg px-4 py-3 border border-border">
+                                <div class="w-8 h-8 rounded-lg bg-emerald/10 flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-4 h-4 text-emerald" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                </div>
+                                <span class="text-sm font-medium text-bone">Free Consultation</span>
+                            </div>
+                            <div class="flex items-center gap-3 bg-obsidian rounded-lg px-4 py-3 border border-border">
+                                <div class="w-8 h-8 rounded-lg bg-emerald/10 flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-4 h-4 text-emerald" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                    </svg>
+                                </div>
+                                <span class="text-sm font-medium text-bone">Response within 24hrs</span>
+                            </div>
+                            <div class="flex items-center gap-3 bg-obsidian rounded-lg px-4 py-3 border border-border">
+                                <div class="w-8 h-8 rounded-lg bg-emerald/10 flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-4 h-4 text-emerald" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                                    </svg>
+                                </div>
+                                <span class="text-sm font-medium text-bone">No Obligation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== FAQ SECTION ======================== -->
+    <section class="py-20 lg:py-28 bg-charcoal/50">
+        <div class="max-w-3xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-14 fade-in-up">
+                <p class="text-sm font-mono text-emerald uppercase tracking-widest mb-4">Common Questions</p>
+                <h2 class="text-3xl lg:text-5xl font-serif font-bold">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="space-y-4 fade-in-up">
+                <!-- FAQ 1 -->
+                <details class="faq-item bg-charcoal rounded-xl border border-border group">
+                    <summary class="flex items-center justify-between cursor-pointer px-6 py-5 text-left">
+                        <span class="text-base font-semibold text-bone pr-4">How quickly can you start working with our facility?</span>
+                        <svg class="w-5 h-5 text-ash flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                    </summary>
+                    <div class="px-6 pb-5 text-ash leading-relaxed">
+                        In most cases, we can begin within one to two weeks of signing an engagement agreement. For urgent situations such as an upcoming audit, bank deadline, or compliance concern, we can often fast-track onboarding and start within days. We move quickly because we know your finances can't wait.
+                    </div>
+                </details>
+
+                <!-- FAQ 2 -->
+                <details class="faq-item bg-charcoal rounded-xl border border-border group">
+                    <summary class="flex items-center justify-between cursor-pointer px-6 py-5 text-left">
+                        <span class="text-base font-semibold text-bone pr-4">Do you work with facilities outside of New York?</span>
+                        <svg class="w-5 h-5 text-ash flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                    </summary>
+                    <div class="px-6 pb-5 text-ash leading-relaxed">
+                        Absolutely. While we are based in Woodmere, NY, we serve nursing homes and healthcare operators nationwide. Our work is conducted remotely with regular virtual meetings, and we travel on-site when needed for larger engagements or critical situations.
+                    </div>
+                </details>
+
+                <!-- FAQ 3 -->
+                <details class="faq-item bg-charcoal rounded-xl border border-border group">
+                    <summary class="flex items-center justify-between cursor-pointer px-6 py-5 text-left">
+                        <span class="text-base font-semibold text-bone pr-4">What size facilities do you typically work with?</span>
+                        <svg class="w-5 h-5 text-ash flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                    </summary>
+                    <div class="px-6 pb-5 text-ash leading-relaxed">
+                        We work with single-site operators as well as portfolios managing 25 or more facilities. Our tiered service plans are designed to match the scale and complexity of your operation, so whether you have one location or dozens, we tailor our approach to fit your needs.
+                    </div>
+                </details>
+
+                <!-- FAQ 4 -->
+                <details class="faq-item bg-charcoal rounded-xl border border-border group">
+                    <summary class="flex items-center justify-between cursor-pointer px-6 py-5 text-left">
+                        <span class="text-base font-semibold text-bone pr-4">How is your pricing structured?</span>
+                        <svg class="w-5 h-5 text-ash flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                    </summary>
+                    <div class="px-6 pb-5 text-ash leading-relaxed">
+                        Pricing depends on the scope of services and the size of your operation. We offer one-time audit engagements, monthly ongoing oversight, and full CFO partnership packages. During your free consultation, we will discuss your needs and provide a transparent quote with no hidden fees or surprises.
+                    </div>
+                </details>
+
+                <!-- FAQ 5 -->
+                <details class="faq-item bg-charcoal rounded-xl border border-border group">
+                    <summary class="flex items-center justify-between cursor-pointer px-6 py-5 text-left">
+                        <span class="text-base font-semibold text-bone pr-4">Can you work alongside our existing accounting team?</span>
+                        <svg class="w-5 h-5 text-ash flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                    </summary>
+                    <div class="px-6 pb-5 text-ash leading-relaxed">
+                        Yes, and we often do. Many of our clients have in-house bookkeepers or accounting staff. We complement their work by providing the strategic CFO-level oversight, reporting, and analysis they may not have the bandwidth or specialization to deliver. Think of us as an extension of your team, not a replacement.
+                    </div>
+                </details>
+
+                <!-- FAQ 6 -->
+                <details class="faq-item bg-charcoal rounded-xl border border-border group">
+                    <summary class="flex items-center justify-between cursor-pointer px-6 py-5 text-left">
+                        <span class="text-base font-semibold text-bone pr-4">What makes Lev different from other outsourced CFO firms?</span>
+                        <svg class="w-5 h-5 text-ash flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                    </summary>
+                    <div class="px-6 pb-5 text-ash leading-relaxed">
+                        We specialize exclusively in nursing homes and healthcare facilities. That singular focus means we understand Medicaid reimbursement, census fluctuations, DOH compliance, and bank covenant structures at a level that generalist firms simply cannot match. Our clients don't have to explain their industry to us; we already speak their language.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== CTA ======================== -->
+    <section class="emerald-gradient py-20 lg:py-24">
+        <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center fade-in-up">
+            <h2 class="text-3xl lg:text-5xl font-serif font-bold text-white mb-6">
+                Prefer to Talk? Call Us Directly.
+            </h2>
+            <p class="font-mono text-3xl lg:text-5xl font-bold text-white mb-6">
+                <a href="tel:516-551-3191" class="hover:text-bone transition-colors">516-551-3191</a>
+            </p>
+            <p class="text-lg text-white/80">
+                Or email us at
+                <a href="mailto:levconsultingllc@gmail.com" class="text-white underline underline-offset-4 hover:text-bone transition-colors">levconsultingllc@gmail.com</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="bg-obsidian pt-16 pb-8 border-t border-border">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-10 mb-12">
+                <div>
+                    <a href="index.html" class="flex items-center gap-3 mb-4">
+                        <div class="w-8 h-8 rounded-lg bg-emerald/10 border border-emerald/20 flex items-center justify-center">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2FBF71" stroke-width="2" stroke-linecap="round">
+                                <path d="M3 12h4l3-9 4 18 3-9h4"/>
+                            </svg>
+                        </div>
+                        <span class="text-lg font-serif font-bold text-bone">Lev Consulting</span>
+                    </a>
+                    <p class="text-sm text-ash leading-relaxed">
+                        The heart of your finances. Outsourced CFO services built exclusively for nursing homes.
+                    </p>
+                </div>
+                <div>
+                    <p class="text-sm font-semibold text-bone uppercase tracking-wider mb-4">Services</p>
+                    <ul class="space-y-2">
+                        <li><a href="service-audit.html" class="text-sm text-ash hover:text-emerald transition-colors">Audit & Financial Review</a></li>
+                        <li><a href="services.html#reporting" class="text-sm text-ash hover:text-emerald transition-colors">Investor Reporting</a></li>
+                        <li><a href="service-optimization.html" class="text-sm text-ash hover:text-emerald transition-colors">Cost Optimization</a></li>
+                        <li><a href="services.html#bank-compliance" class="text-sm text-ash hover:text-emerald transition-colors">Bank Compliance</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="text-sm font-semibold text-bone uppercase tracking-wider mb-4">Company</p>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-sm text-ash hover:text-emerald transition-colors">About</a></li>
+                        <li><a href="benefits.html" class="text-sm text-ash hover:text-emerald transition-colors">Benefits</a></li>
+                        <li><a href="blog.html" class="text-sm text-ash hover:text-emerald transition-colors">Insights</a></li>
+                        <li><a href="contact.html" class="text-sm text-ash hover:text-emerald transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="text-sm font-semibold text-bone uppercase tracking-wider mb-4">Get in Touch</p>
+                    <ul class="space-y-2">
+                        <li><a href="tel:516-551-3191" class="text-sm text-ash hover:text-emerald transition-colors font-mono">516-551-3191</a></li>
+                        <li><a href="mailto:levconsultingllc@gmail.com" class="text-sm text-ash hover:text-emerald transition-colors">levconsultingllc@gmail.com</a></li>
+                        <li class="text-sm text-ash">Woodmere, NY</li>
+                        <li class="text-sm text-ash">Serving facilities nationwide</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-heartbeat mb-8"></div>
+
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-ash">
+                <p>&copy; 2025 Lev Consulting LLC. All rights reserved.</p>
+                <p>The Heart of Your Finances</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

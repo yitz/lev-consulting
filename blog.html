@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insights & Resources — Lev Consulting | Healthcare Finance Blog</title>
+    <meta name="description" content="Expert insights on nursing home finance, GAAP compliance, cost optimization, and investor reporting. Thought leadership from Lev Consulting's outsourced CFO team.">
+    <meta name="keywords" content="nursing home finance blog, healthcare CFO insights, GAAP compliance tips, nursing home cost optimization, investor reporting healthcare">
+    <link rel="canonical" href="https://www.levconsulting.com/blog">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Insights & Resources — Lev Consulting">
+    <meta property="og:description" content="Expert insights on nursing home finance, compliance, cost optimization, and investor reporting from Lev Consulting.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.levconsulting.com/blog">
+    <meta property="og:image" content="https://www.levconsulting.com/images/og-image.jpg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian:  { DEFAULT: '#0D1117', light: '#161B22' },
+                        charcoal:  '#161B22',
+                        emerald:   { DEFAULT: '#2FBF71', light: '#34D67E', dark: '#1F7A54' },
+                        gold:      '#E8B931',
+                        heart:     '#E04040',
+                        bone:      '#F0EDE8',
+                        ash:       '#8B949E',
+                        border:    '#30363D',
+                    },
+                    fontFamily: {
+                        serif:  ['Playfair Display', 'Georgia', 'serif'],
+                        sans:   ['Inter', 'system-ui', 'sans-serif'],
+                        mono:   ['JetBrains Mono', 'monospace'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-obsidian text-bone font-sans antialiased">
+
+    <!-- ======================== HEADER ======================== -->
+    <header id="main-header" class="fixed top-0 left-0 right-0 z-50 bg-obsidian/80 backdrop-blur-sm">
+        <nav class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-lg bg-emerald/10 border border-emerald/20 flex items-center justify-center group-hover:bg-emerald/20 transition-colors">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2FBF71" stroke-width="2" stroke-linecap="round">
+                            <path d="M3 12h4l3-9 4 18 3-9h4"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="text-lg font-serif font-bold text-bone tracking-wide">Lev</span>
+                        <span class="text-lg font-serif font-light text-ash ml-1">Consulting</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="services.html" class="text-sm text-ash hover:text-bone transition-colors">Services</a>
+                    <a href="benefits.html" class="text-sm text-ash hover:text-bone transition-colors">Benefits</a>
+                    <a href="about.html" class="text-sm text-ash hover:text-bone transition-colors">About</a>
+                    <a href="blog.html" class="text-sm text-bone transition-colors">Insights</a>
+                    <a href="contact.html" class="text-sm text-ash hover:text-bone transition-colors">Contact</a>
+                    <a href="contact.html" class="ml-2 px-5 py-2.5 bg-emerald text-obsidian text-sm font-semibold rounded-lg hover:bg-emerald-light transition-colors">
+                        Get Started
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden text-bone p-2" aria-expanded="false" aria-label="Toggle menu">
+                    <svg class="menu-open w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                    <svg class="menu-close w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden lg:hidden pb-6 border-t border-border mt-2 pt-4">
+                <div class="flex flex-col gap-4">
+                    <a href="services.html" class="text-ash hover:text-bone transition-colors">Services</a>
+                    <a href="benefits.html" class="text-ash hover:text-bone transition-colors">Benefits</a>
+                    <a href="about.html" class="text-ash hover:text-bone transition-colors">About</a>
+                    <a href="blog.html" class="text-bone transition-colors">Insights</a>
+                    <a href="contact.html" class="text-ash hover:text-bone transition-colors">Contact</a>
+                    <a href="contact.html" class="mt-2 px-5 py-2.5 bg-emerald text-obsidian text-sm font-semibold rounded-lg text-center hover:bg-emerald-light transition-colors">
+                        Get Started
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Spacer for fixed header -->
+    <div class="h-20"></div>
+
+    <!-- ======================== HERO ======================== -->
+    <section class="relative py-20 lg:py-28 overflow-hidden">
+        <!-- Emerald glow background -->
+        <div class="absolute inset-0 pointer-events-none">
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[600px] bg-emerald/[0.04] rounded-full blur-3xl"></div>
+            <div class="absolute top-0 right-0 w-[400px] h-[400px] bg-emerald/[0.03] rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+            <!-- Breadcrumb -->
+            <nav class="flex items-center gap-2 text-sm mb-10 fade-in-up" aria-label="Breadcrumb">
+                <a href="index.html" class="text-ash hover:text-emerald transition-colors">Home</a>
+                <svg class="w-4 h-4 text-ash/40" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+                <span class="text-emerald">Insights</span>
+            </nav>
+
+            <div class="text-center max-w-3xl mx-auto fade-in-up">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold mb-6 leading-tight">
+                    Insights &<br>
+                    <span class="text-emerald">Resources</span>
+                </h1>
+                <p class="text-lg lg:text-xl text-ash leading-relaxed max-w-2xl mx-auto">
+                    Expert perspectives on nursing home finance, compliance, cost optimization, and investor relations. Actionable guidance from our outsourced CFO team.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== TOPIC FILTER PILLS ======================== -->
+    <section class="pb-12">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex flex-wrap gap-3 justify-center fade-in-up">
+                <button class="px-5 py-2.5 bg-emerald text-obsidian text-sm font-semibold rounded-full transition-colors">
+                    All
+                </button>
+                <button class="px-5 py-2.5 bg-charcoal text-ash text-sm font-medium rounded-full border border-border hover:border-emerald/40 hover:text-bone transition-colors">
+                    Financial Strategy
+                </button>
+                <button class="px-5 py-2.5 bg-charcoal text-ash text-sm font-medium rounded-full border border-border hover:border-emerald/40 hover:text-bone transition-colors">
+                    Compliance
+                </button>
+                <button class="px-5 py-2.5 bg-charcoal text-ash text-sm font-medium rounded-full border border-border hover:border-emerald/40 hover:text-bone transition-colors">
+                    Investor Relations
+                </button>
+                <button class="px-5 py-2.5 bg-charcoal text-ash text-sm font-medium rounded-full border border-border hover:border-emerald/40 hover:text-bone transition-colors">
+                    Cost Optimization
+                </button>
+                <button class="px-5 py-2.5 bg-charcoal text-ash text-sm font-medium rounded-full border border-border hover:border-emerald/40 hover:text-bone transition-colors">
+                    Industry Trends
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== BLOG ARTICLE CARDS ======================== -->
+    <section class="pb-24" aria-labelledby="blog-heading">
+        <h2 id="blog-heading" class="sr-only">Blog Articles</h2>
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+
+                <!-- Card 1 -->
+                <a href="#" class="blog-card group block bg-charcoal rounded-2xl border border-border overflow-hidden hover:border-emerald/30 transition-all duration-300 fade-in-up">
+                    <!-- Image area -->
+                    <div class="relative h-52 overflow-hidden">
+                        <div class="blog-card-image w-full h-full bg-gradient-to-br from-charcoal via-obsidian-light to-charcoal flex items-center justify-center">
+                            <svg class="w-16 h-16 text-border" fill="none" stroke="currentColor" stroke-width="1" viewBox="0 0 24 24">
+                                <path d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4.5c-.77-.833-2.694-.833-3.464 0L3.34 16.5c-.77.833.192 2.5 1.732 2.5z"/>
+                            </svg>
+                        </div>
+                        <!-- Category badge -->
+                        <span class="absolute top-4 left-4 px-3 py-1 bg-emerald/90 text-obsidian text-xs font-bold uppercase tracking-wider rounded-full">
+                            Financial Strategy
+                        </span>
+                    </div>
+                    <!-- Content -->
+                    <div class="p-6">
+                        <h3 class="font-serif font-bold text-lg text-bone mb-3 leading-snug group-hover:text-emerald transition-colors">
+                            5 Financial Red Flags Every Nursing Home Investor Should Watch For
+                        </h3>
+                        <p class="text-ash text-sm leading-relaxed line-clamp-2 mb-4">
+                            Learn to identify the warning signs in financial statements that signal deeper operational issues before they become costly problems for your portfolio.
+                        </p>
+                        <div class="flex items-center gap-3 text-xs font-mono text-ash">
+                            <time datetime="2025-01-15">Jan 15, 2025</time>
+                            <span class="w-1 h-1 bg-border rounded-full"></span>
+                            <span>8 min read</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Card 2 -->
+                <a href="#" class="blog-card group block bg-charcoal rounded-2xl border border-border overflow-hidden hover:border-emerald/30 transition-all duration-300 fade-in-up fade-delay-1">
+                    <!-- Image area -->
+                    <div class="relative h-52 overflow-hidden">
+                        <div class="blog-card-image w-full h-full bg-gradient-to-br from-charcoal via-obsidian-light to-charcoal flex items-center justify-center">
+                            <svg class="w-16 h-16 text-border" fill="none" stroke="currentColor" stroke-width="1" viewBox="0 0 24 24">
+                                <path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <!-- Category badge -->
+                        <span class="absolute top-4 left-4 px-3 py-1 bg-gold/90 text-obsidian text-xs font-bold uppercase tracking-wider rounded-full">
+                            Cost Optimization
+                        </span>
+                    </div>
+                    <!-- Content -->
+                    <div class="p-6">
+                        <h3 class="font-serif font-bold text-lg text-bone mb-3 leading-snug group-hover:text-emerald transition-colors">
+                            The True Cost of Not Having a Dedicated CFO
+                        </h3>
+                        <p class="text-ash text-sm leading-relaxed line-clamp-2 mb-4">
+                            Facilities without dedicated financial leadership leave money on the table every month. Discover the hidden costs and how outsourced CFO services close the gap.
+                        </p>
+                        <div class="flex items-center gap-3 text-xs font-mono text-ash">
+                            <time datetime="2025-01-08">Jan 8, 2025</time>
+                            <span class="w-1 h-1 bg-border rounded-full"></span>
+                            <span>6 min read</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Card 3 -->
+                <a href="#" class="blog-card group block bg-charcoal rounded-2xl border border-border overflow-hidden hover:border-emerald/30 transition-all duration-300 fade-in-up fade-delay-2">
+                    <!-- Image area -->
+                    <div class="relative h-52 overflow-hidden">
+                        <div class="blog-card-image w-full h-full bg-gradient-to-br from-charcoal via-obsidian-light to-charcoal flex items-center justify-center">
+                            <svg class="w-16 h-16 text-border" fill="none" stroke="currentColor" stroke-width="1" viewBox="0 0 24 24">
+                                <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                            </svg>
+                        </div>
+                        <!-- Category badge -->
+                        <span class="absolute top-4 left-4 px-3 py-1 bg-heart/90 text-white text-xs font-bold uppercase tracking-wider rounded-full">
+                            Compliance
+                        </span>
+                    </div>
+                    <!-- Content -->
+                    <div class="p-6">
+                        <h3 class="font-serif font-bold text-lg text-bone mb-3 leading-snug group-hover:text-emerald transition-colors">
+                            Navigating Bank Covenant Compliance in Healthcare
+                        </h3>
+                        <p class="text-ash text-sm leading-relaxed line-clamp-2 mb-4">
+                            A single covenant breach can trigger loan acceleration. Learn the proactive monitoring strategies that keep your banking relationships healthy and financing secure.
+                        </p>
+                        <div class="flex items-center gap-3 text-xs font-mono text-ash">
+                            <time datetime="2024-12-20">Dec 20, 2024</time>
+                            <span class="w-1 h-1 bg-border rounded-full"></span>
+                            <span>10 min read</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Card 4 -->
+                <a href="#" class="blog-card group block bg-charcoal rounded-2xl border border-border overflow-hidden hover:border-emerald/30 transition-all duration-300 fade-in-up">
+                    <!-- Image area -->
+                    <div class="relative h-52 overflow-hidden">
+                        <div class="blog-card-image w-full h-full bg-gradient-to-br from-charcoal via-obsidian-light to-charcoal flex items-center justify-center">
+                            <svg class="w-16 h-16 text-border" fill="none" stroke="currentColor" stroke-width="1" viewBox="0 0 24 24">
+                                <path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                            </svg>
+                        </div>
+                        <!-- Category badge -->
+                        <span class="absolute top-4 left-4 px-3 py-1 bg-emerald/90 text-obsidian text-xs font-bold uppercase tracking-wider rounded-full">
+                            Investor Relations
+                        </span>
+                    </div>
+                    <!-- Content -->
+                    <div class="p-6">
+                        <h3 class="font-serif font-bold text-lg text-bone mb-3 leading-snug group-hover:text-emerald transition-colors">
+                            How to Build Investor-Ready Financial Reports
+                        </h3>
+                        <p class="text-ash text-sm leading-relaxed line-clamp-2 mb-4">
+                            Investors expect transparency, consistency, and clarity. We break down the essential components of an investor-ready financial package that builds lasting confidence.
+                        </p>
+                        <div class="flex items-center gap-3 text-xs font-mono text-ash">
+                            <time datetime="2024-12-12">Dec 12, 2024</time>
+                            <span class="w-1 h-1 bg-border rounded-full"></span>
+                            <span>7 min read</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Card 5 -->
+                <a href="#" class="blog-card group block bg-charcoal rounded-2xl border border-border overflow-hidden hover:border-emerald/30 transition-all duration-300 fade-in-up fade-delay-1">
+                    <!-- Image area -->
+                    <div class="relative h-52 overflow-hidden">
+                        <div class="blog-card-image w-full h-full bg-gradient-to-br from-charcoal via-obsidian-light to-charcoal flex items-center justify-center">
+                            <svg class="w-16 h-16 text-border" fill="none" stroke="currentColor" stroke-width="1" viewBox="0 0 24 24">
+                                <path d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+                            </svg>
+                        </div>
+                        <!-- Category badge -->
+                        <span class="absolute top-4 left-4 px-3 py-1 bg-gold/90 text-obsidian text-xs font-bold uppercase tracking-wider rounded-full">
+                            Cost Optimization
+                        </span>
+                    </div>
+                    <!-- Content -->
+                    <div class="p-6">
+                        <h3 class="font-serif font-bold text-lg text-bone mb-3 leading-snug group-hover:text-emerald transition-colors">
+                            Medicaid Reimbursement Optimization: A Complete Guide
+                        </h3>
+                        <p class="text-ash text-sm leading-relaxed line-clamp-2 mb-4">
+                            Maximize your Medicaid revenue with proven strategies for rate optimization, documentation improvement, and appeal processes that recover lost reimbursement.
+                        </p>
+                        <div class="flex items-center gap-3 text-xs font-mono text-ash">
+                            <time datetime="2024-11-28">Nov 28, 2024</time>
+                            <span class="w-1 h-1 bg-border rounded-full"></span>
+                            <span>12 min read</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Card 6 -->
+                <a href="#" class="blog-card group block bg-charcoal rounded-2xl border border-border overflow-hidden hover:border-emerald/30 transition-all duration-300 fade-in-up fade-delay-2">
+                    <!-- Image area -->
+                    <div class="relative h-52 overflow-hidden">
+                        <div class="blog-card-image w-full h-full bg-gradient-to-br from-charcoal via-obsidian-light to-charcoal flex items-center justify-center">
+                            <svg class="w-16 h-16 text-border" fill="none" stroke="currentColor" stroke-width="1" viewBox="0 0 24 24">
+                                <path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                        </div>
+                        <!-- Category badge -->
+                        <span class="absolute top-4 left-4 px-3 py-1 bg-ash/80 text-obsidian text-xs font-bold uppercase tracking-wider rounded-full">
+                            Industry Trends
+                        </span>
+                    </div>
+                    <!-- Content -->
+                    <div class="p-6">
+                        <h3 class="font-serif font-bold text-lg text-bone mb-3 leading-snug group-hover:text-emerald transition-colors">
+                            2025 Nursing Home Financial Trends to Watch
+                        </h3>
+                        <p class="text-ash text-sm leading-relaxed line-clamp-2 mb-4">
+                            From staffing cost pressures to evolving reimbursement models, here are the financial trends shaping the skilled nursing industry this year and how to prepare.
+                        </p>
+                        <div class="flex items-center gap-3 text-xs font-mono text-ash">
+                            <time datetime="2024-11-15">Nov 15, 2024</time>
+                            <span class="w-1 h-1 bg-border rounded-full"></span>
+                            <span>9 min read</span>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== NEWSLETTER SIGNUP ======================== -->
+    <section class="py-20 lg:py-24 bg-charcoal/50 relative overflow-hidden" aria-labelledby="newsletter-heading">
+        <!-- Emerald accent glow -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[2px] bg-gradient-to-r from-transparent via-emerald/40 to-transparent"></div>
+
+        <div class="max-w-3xl mx-auto px-6 lg:px-8 text-center fade-in-up">
+            <p class="text-sm font-mono text-emerald uppercase tracking-widest mb-4">Newsletter</p>
+            <h2 id="newsletter-heading" class="text-3xl lg:text-4xl font-serif font-bold mb-4">Stay Informed</h2>
+            <p class="text-lg text-ash leading-relaxed mb-10 max-w-xl mx-auto">
+                Get expert nursing home finance insights delivered to your inbox.
+            </p>
+
+            <form class="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto mb-4" action="#" method="POST">
+                <label for="newsletter-email" class="sr-only">Email Address</label>
+                <input
+                    type="email"
+                    id="newsletter-email"
+                    name="email"
+                    placeholder="Enter your email address"
+                    required
+                    class="form-input-dark flex-1 px-5 py-3.5 rounded-lg text-sm"
+                >
+                <button type="submit" class="px-8 py-3.5 bg-emerald text-obsidian text-sm font-semibold rounded-lg hover:bg-emerald-light transition-colors whitespace-nowrap">
+                    Subscribe
+                </button>
+            </form>
+
+            <p class="text-xs text-ash/60">No spam. Unsubscribe anytime.</p>
+        </div>
+    </section>
+
+    <!-- ======================== CTA ======================== -->
+    <section class="emerald-gradient py-20 lg:py-24">
+        <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center fade-in-up">
+            <h2 class="text-3xl lg:text-5xl font-serif font-bold text-white mb-6">
+                Need Personalized<br>Financial Guidance?
+            </h2>
+            <p class="text-lg text-white/80 mb-4 max-w-2xl mx-auto">
+                Schedule a free consultation to discuss your facility's specific needs.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8">
+                <p class="font-mono text-white/90">
+                    <a href="tel:516-551-3191" class="hover:text-white transition-colors">516-551-3191</a>
+                </p>
+                <span class="hidden sm:block text-white/40">|</span>
+                <p class="font-mono text-white/90">
+                    <a href="mailto:levconsultingllc@gmail.com" class="hover:text-white transition-colors">levconsultingllc@gmail.com</a>
+                </p>
+            </div>
+            <a href="contact.html" class="inline-block px-10 py-4 bg-white text-emerald-dark font-semibold rounded-lg hover:bg-bone transition-colors text-lg">
+                Get in Touch
+            </a>
+        </div>
+    </section>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="bg-obsidian pt-16 pb-8 border-t border-border">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-10 mb-12">
+                <!-- Brand -->
+                <div>
+                    <a href="index.html" class="flex items-center gap-3 mb-4">
+                        <div class="w-8 h-8 rounded-lg bg-emerald/10 border border-emerald/20 flex items-center justify-center">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2FBF71" stroke-width="2" stroke-linecap="round">
+                                <path d="M3 12h4l3-9 4 18 3-9h4"/>
+                            </svg>
+                        </div>
+                        <span class="text-lg font-serif font-bold text-bone">Lev Consulting</span>
+                    </a>
+                    <p class="text-sm text-ash leading-relaxed">
+                        The heart of your finances. Outsourced CFO services built exclusively for nursing homes.
+                    </p>
+                </div>
+                <!-- Services -->
+                <div>
+                    <p class="text-sm font-semibold text-bone uppercase tracking-wider mb-4">Services</p>
+                    <ul class="space-y-2">
+                        <li><a href="service-audit.html" class="text-sm text-ash hover:text-emerald transition-colors">Audit & Financial Review</a></li>
+                        <li><a href="services.html#reporting" class="text-sm text-ash hover:text-emerald transition-colors">Investor Reporting</a></li>
+                        <li><a href="service-optimization.html" class="text-sm text-ash hover:text-emerald transition-colors">Cost Optimization</a></li>
+                        <li><a href="services.html#bank-compliance" class="text-sm text-ash hover:text-emerald transition-colors">Bank Compliance</a></li>
+                    </ul>
+                </div>
+                <!-- Company -->
+                <div>
+                    <p class="text-sm font-semibold text-bone uppercase tracking-wider mb-4">Company</p>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-sm text-ash hover:text-emerald transition-colors">About</a></li>
+                        <li><a href="benefits.html" class="text-sm text-ash hover:text-emerald transition-colors">Benefits</a></li>
+                        <li><a href="blog.html" class="text-sm text-ash hover:text-emerald transition-colors">Insights</a></li>
+                        <li><a href="contact.html" class="text-sm text-ash hover:text-emerald transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- Contact -->
+                <div>
+                    <p class="text-sm font-semibold text-bone uppercase tracking-wider mb-4">Get in Touch</p>
+                    <ul class="space-y-2">
+                        <li><a href="tel:516-551-3191" class="text-sm text-ash hover:text-emerald transition-colors font-mono">516-551-3191</a></li>
+                        <li><a href="mailto:levconsultingllc@gmail.com" class="text-sm text-ash hover:text-emerald transition-colors">levconsultingllc@gmail.com</a></li>
+                        <li class="text-sm text-ash">Woodmere, NY</li>
+                        <li class="text-sm text-ash">Serving facilities nationwide</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-heartbeat mb-8"></div>
+
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-ash">
+                <p>&copy; 2025 Lev Consulting LLC. All rights reserved.</p>
+                <p>The Heart of Your Finances</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

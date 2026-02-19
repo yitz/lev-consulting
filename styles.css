@@ -1,0 +1,300 @@
+/* ============================================================
+   LEV CONSULTING — "Heartbeat Luxury" Design System
+   Dark-mode-first. Heartbeat motif. Luxury finance aesthetic.
+   ============================================================ */
+
+/* ---- Base ---- */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0D1117;
+    color: #F0EDE8;
+}
+
+/* ---- Heartbeat SVG Line Animation ---- */
+.heartbeat-line {
+    stroke-dasharray: 1200;
+    stroke-dashoffset: 1200;
+    transition: stroke-dashoffset 2s ease-out;
+}
+.heartbeat-line.animate {
+    stroke-dashoffset: 0;
+}
+
+/* Hero heartbeat morph */
+@keyframes heartbeat-draw {
+    from { stroke-dashoffset: 1200; }
+    to   { stroke-dashoffset: 0; }
+}
+.hero-heartbeat {
+    stroke-dasharray: 1200;
+    animation: heartbeat-draw 2.5s ease-out forwards;
+    animation-delay: 0.5s;
+    stroke-dashoffset: 1200;
+}
+
+/* Heartbeat pulse glow */
+@keyframes pulse-glow {
+    0%, 100% { filter: drop-shadow(0 0 2px #E04040); }
+    50%      { filter: drop-shadow(0 0 12px #E04040); }
+}
+.heartbeat-pulse {
+    animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* ---- Cursor Glow (Hero) ---- */
+.cursor-glow {
+    position: relative;
+    overflow: hidden;
+}
+.cursor-glow::before {
+    content: '';
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(47, 191, 113, 0.08) 0%, transparent 70%);
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 1;
+}
+.cursor-glow.active::before {
+    opacity: 1;
+}
+
+/* ---- Header ---- */
+#main-header {
+    transition: box-shadow 0.3s ease, background-color 0.3s ease;
+}
+#main-header.scrolled {
+    background-color: rgba(13, 17, 23, 0.95);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 1px 0 rgba(47, 191, 113, 0.1);
+}
+
+/* ---- Fade-in on Scroll ---- */
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(32px);
+    transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+.fade-in-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Staggered delays */
+.fade-delay-1 { transition-delay: 0.1s; }
+.fade-delay-2 { transition-delay: 0.2s; }
+.fade-delay-3 { transition-delay: 0.3s; }
+.fade-delay-4 { transition-delay: 0.4s; }
+
+/* ---- Counter Animation ---- */
+.counter-value {
+    font-variant-numeric: tabular-nums;
+}
+
+/* ---- Service Tabs ---- */
+.service-tab {
+    border-left: 3px solid transparent;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.service-tab:hover {
+    background-color: rgba(47, 191, 113, 0.05);
+}
+.service-tab.active {
+    border-left-color: #2FBF71;
+    background-color: rgba(47, 191, 113, 0.08);
+    box-shadow: -4px 0 16px rgba(47, 191, 113, 0.15);
+}
+
+/* Tab content panels */
+.tab-panel {
+    opacity: 0;
+    transform: translateX(16px);
+    position: absolute;
+    visibility: hidden;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+.tab-panel.active {
+    opacity: 1;
+    transform: translateX(0);
+    position: relative;
+    visibility: visible;
+}
+
+/* ---- Card Hover Effects ---- */
+.card-glow {
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-glow::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #2FBF71, transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.card-glow:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 32px rgba(47, 191, 113, 0.1);
+}
+.card-glow:hover::before {
+    opacity: 1;
+}
+
+/* ---- Testimonial Slider ---- */
+.testimonial-slide {
+    opacity: 0;
+    transform: scale(0.98);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    position: absolute;
+    width: 100%;
+}
+.testimonial-slide.active {
+    opacity: 1;
+    transform: scale(1);
+    position: relative;
+}
+.testimonial-dot {
+    transition: all 0.3s ease;
+}
+.testimonial-dot.active {
+    background-color: #2FBF71;
+    transform: scale(1.4);
+}
+
+/* ---- Pricing Card ---- */
+.pricing-popular {
+    border: 1px solid #2FBF71;
+    box-shadow: 0 0 40px rgba(47, 191, 113, 0.12), 0 0 80px rgba(47, 191, 113, 0.05);
+}
+
+/* ---- Section Clip Paths ---- */
+.clip-diagonal {
+    clip-path: polygon(0 0, 100% 4%, 100% 100%, 0 96%);
+}
+.clip-diagonal-reverse {
+    clip-path: polygon(0 4%, 100% 0, 100% 96%, 0 100%);
+}
+
+/* ---- Emerald Gradient CTA ---- */
+.emerald-gradient {
+    background: linear-gradient(135deg, #1F7A54 0%, #2FBF71 50%, #34D67E 100%);
+}
+
+/* ---- Form Inputs (Dark) ---- */
+.form-input-dark {
+    background-color: #161B22;
+    border: 1px solid #30363D;
+    color: #F0EDE8;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.form-input-dark:focus {
+    outline: none;
+    border-color: #2FBF71;
+    box-shadow: 0 0 0 3px rgba(47, 191, 113, 0.15);
+}
+.form-input-dark::placeholder {
+    color: #8B949E;
+}
+
+/* ---- Blog Card ---- */
+.blog-card:hover .blog-card-image {
+    transform: scale(1.05);
+}
+.blog-card-image {
+    transition: transform 0.4s ease;
+}
+
+/* ---- Heartbeat Footer Border ---- */
+.footer-heartbeat {
+    background: linear-gradient(90deg,
+        transparent 0%,
+        #E04040 15%,
+        #E04040 15.5%,
+        transparent 16%,
+        transparent 20%,
+        #2FBF71 35%,
+        #2FBF71 36%,
+        transparent 40%,
+        transparent 44%,
+        #E04040 48%,
+        #2FBF71 52%,
+        transparent 56%,
+        transparent 60%,
+        #2FBF71 64%,
+        #2FBF71 64.5%,
+        transparent 65%,
+        transparent 100%
+    );
+    height: 2px;
+    opacity: 0.6;
+}
+
+/* ---- Selection ---- */
+::selection {
+    background-color: #2FBF71;
+    color: #0D1117;
+}
+
+/* ---- Timeline connector (service detail pages) ---- */
+.timeline-line {
+    position: absolute;
+    left: 24px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, #2FBF71, #E04040, #2FBF71);
+    opacity: 0.3;
+}
+.timeline-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #2FBF71;
+    border: 2px solid #0D1117;
+    position: relative;
+    z-index: 2;
+}
+
+/* ---- Animated Bar Charts ---- */
+.bar-fill {
+    transition: width 1.5s ease-out;
+    width: 0;
+}
+.bar-fill.animate {
+    /* width set via inline style */
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 768px) {
+    .cursor-glow::before {
+        display: none;
+    }
+    .clip-diagonal,
+    .clip-diagonal-reverse {
+        clip-path: none;
+    }
+}
+
+/* ---- Print ---- */
+@media print {
+    header, footer, .no-print {
+        display: none !important;
+    }
+    body {
+        color: #000;
+        background: #fff;
+    }
+}
