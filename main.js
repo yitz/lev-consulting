@@ -270,12 +270,57 @@ document.addEventListener('DOMContentLoaded', function () {
                 return;
             }
 
-            // Show success
-            var successMsg = document.getElementById('form-success');
-            if (successMsg) {
-                contactForm.classList.add('hidden');
-                successMsg.classList.remove('hidden');
-            }
+            // Disable submit button while sending
+            var submitBtn = contactForm.querySelector('button[type="submit"]');
+            var originalText = submitBtn.textContent;
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Sending...';
+            submitBtn.classList.add('opacity-60', 'cursor-not-allowed');
+
+            // Collect form data
+            var payload = {
+                full_name: (contactForm.querySelector('#full-name').value || '').trim(),
+                email: (contactForm.querySelector('#email').value || '').trim(),
+                phone: (contactForm.querySelector('#phone').value || '').trim(),
+                facility_name: (contactForm.querySelector('#facility-name').value || '').trim(),
+                num_facilities: (contactForm.querySelector('#num-facilities').value || '').trim(),
+                service_interest: (contactForm.querySelector('#service-interest').value || '').trim(),
+                message: (contactForm.querySelector('#message').value || '').trim(),
+            };
+
+            // Submit to API
+            fetch('/api/contact', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload),
+            })
+            .then(function (res) {
+                if (!res.ok) throw new Error('Server error');
+                var successMsg = document.getElementById('form-success');
+                if (successMsg) {
+                    contactForm.classList.add('hidden');
+                    successMsg.classList.remove('hidden');
+                }
+            })
+            .catch(function () {
+                // Fallback: open mailto
+                var subject = encodeURIComponent('Consultation Request from ' + payload.full_name);
+                var body = encodeURIComponent(
+                    'Name: ' + payload.full_name + '\n' +
+                    'Email: ' + payload.email + '\n' +
+                    'Phone: ' + (payload.phone || 'N/A') + '\n' +
+                    'Facility: ' + (payload.facility_name || 'N/A') + '\n' +
+                    'Facilities: ' + (payload.num_facilities || 'N/A') + '\n' +
+                    'Service: ' + (payload.service_interest || 'N/A') + '\n\n' +
+                    payload.message
+                );
+                window.location.href = 'mailto:info@levconsultingllc.com?subject=' + subject + '&body=' + body;
+            })
+            .finally(function () {
+                submitBtn.disabled = false;
+                submitBtn.textContent = originalText;
+                submitBtn.classList.remove('opacity-60', 'cursor-not-allowed');
+            });
         });
     }
 
